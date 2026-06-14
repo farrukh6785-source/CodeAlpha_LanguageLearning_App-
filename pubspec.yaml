@@ -1,0 +1,41 @@
+name: languagelearningapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1      # State Management
+  flutter_tts: ^4.1.0           # Native text-to-speech for word pronunciations
+  google_fonts: ^6.2.1          # Elegant UI typography
+  audioplayers: ^6.0.0          # Sound effects for correct/incorrect answers
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Aligned independently to resolve the compilation trap
+  flutter_launcher_icons: ^0.13.1
+
+  flutter_lints: ^5.0.0
+
+# Launcher Icons Configuration Engine (Now Activated)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  image_path: "assets/learning_app.png"
+  adaptive_icon_background: "#121826"
+  adaptive_icon_foreground: "assets/learning_app.png"
+
+flutter:
+  uses-material-design: true
+
+  # Make sure this has exactly 2 spaces indentation and is spelled correctly:
+  assets:
+    - assets/learning_app.png

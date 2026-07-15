@@ -1,6 +1,6 @@
 # languagelearningapp
 
-A new Flutter project.
+A language learning app that makes practicing new vocabulary and phrases simple and engaging.
 
 ## Getting Started
 
